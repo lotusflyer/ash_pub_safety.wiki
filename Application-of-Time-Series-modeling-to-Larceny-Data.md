@@ -18,8 +18,12 @@ The purpose of the TS models are:
 # Approach
 The approach is based on using the TS library from Statsmodels. Also the approach draws heavily on the material in  https://machinelearningmastery.com/introduction-to-time-series-forecasting-with-python/
 
-# Results
+# Code
 The Jupyter notebooks include an exploration notebook and three TS models: AR, ARMA and ARIMA. The key models are in the exploration and ARMA notebooks. The ARMA model is predictive.
 
 https://github.com/lotusflyer/ash_pub_safety/blob/master/initial_exploration_pub_safe.ipynb
 https://github.com/lotusflyer/ash_pub_safety/blob/master/ash_lar_arma_model.ipynb
+
+# Results / Conclusions
+
+Based on this preliminary analysis 
