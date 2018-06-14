@@ -10,8 +10,8 @@ Time Series were chosen because:
 
 # Purpose
 The purpose of the TS models are:
-- Increase understanding of the Temporal structure of the underlying phenomenon
-- Look for Seasonality
+- Increase understanding of the temporal structure of the underlying phenomenon
+- Look for seasonality
 - Find suggestive patterns in the data
 - Build a predictive TS model
 
