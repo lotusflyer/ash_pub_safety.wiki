@@ -26,4 +26,20 @@ https://github.com/lotusflyer/ash_pub_safety/blob/master/ash_lar_arma_model.ipyn
 
 # Results / Conclusions
 
-Based on this preliminary analysis 
+Based on this preliminary analysis we are finding
+
+## Exploration
+
+1. 27,657 larceny incidents from 2005 to 2018
+2. A weak upward trend
+3. A yearly seasonal cycle
+4. Of 38 extra larcenies in the worst periods
+5. A seasonal peak of July 31st
+6. A similar seasonal cycle for burglaries
+7. A similar peak of July 31st
+8. Is it related to "Bele Chere" (last weekend of July)?
+
+
+
+
+
