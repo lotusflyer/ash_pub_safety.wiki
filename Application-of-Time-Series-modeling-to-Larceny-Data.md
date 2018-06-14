@@ -39,6 +39,12 @@ Based on this preliminary analysis we are finding
 7. A similar peak of July 31st
 8. Is it related to "Bele Chere" (last weekend of July)?
 
+## ARMA Predictive Modeling
+
+1. Successfully built an ARMA model with a lag of 12
+2. Able to predict coming months
+3. Model decays as you go further out
+
 
 
 
